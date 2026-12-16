@@ -287,3 +287,85 @@ footer p {
     }
 }
 
+
+/* =====================================
+   404VERSE CINEMATIC ASCII VIDEO
+===================================== */
+
+.video-showcase {
+    padding: 100px 8%;
+    text-align: center;
+    border-top: 1px solid rgba(255,145,65,.2);
+    background:
+        radial-gradient(ellipse at center, rgba(255,105,25,.09), transparent 65%),
+        #090609;
+}
+
+.video-showcase h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(25px, 4vw, 42px);
+    color: #ffb16e;
+    margin-bottom: 20px;
+    text-shadow: 0 0 22px rgba(255,116,37,.4);
+}
+
+.video-description {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    color: #bbaaa0;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.video-frame {
+    max-width: 1050px;
+    margin: auto;
+    padding: 10px;
+    border: 1px solid rgba(255,145,65,.55);
+    border-radius: 14px;
+    background: #120a0a;
+    box-shadow: 0 0 45px rgba(255,105,30,.16);
+}
+
+.video-frame video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    background: #000;
+}
+
+.video-caption {
+    margin-top: 22px;
+    color: #ffad69;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.video-tag {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 9px 16px;
+    border: 1px solid rgba(255,145,65,.4);
+    border-radius: 5px;
+    color: #ffb16e;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+@media(max-width:600px) {
+    .video-showcase {
+        padding: 75px 5%;
+    }
+
+    .video-frame {
+        padding: 5px;
+    }
+
+    .video-caption {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+}
+
