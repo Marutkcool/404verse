@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404VERSE | Enter The Unknown</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">404VERSE<span>.</span></div>
+    <div class="nav-links">
+        <a href="#home">HOME</a>
+        <a href="#universe">UNIVERSE</a>
+        <a href="#projects">DIMENSIONS</a>
+        <a href="#about">ABOUT</a>
+    </div>
+</nav>
+
+<main>
+    <section class="hero" id="home">
+        <div class="orbit"></div>
+        <div class="tag">WELCOME TO THE UNKNOWN</div>
+        <h1>404VERSE</h1>
+        <p>WHERE <span>CREATIVITY</span> MEETS TECHNOLOGY.</p>
+        <p class="hero-description">
+            Explore the intersection of AI, code, digital art
+            and futuristic imagination.
+        </p>
+        <a href="#projects" class="explore-btn">ENTER THE UNIVERSE →</a>
+        <div class="scroll-text">SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="universe" id="universe">
+        <div class="tag">A WORLD WITHOUT LIMITS</div>
+        <h2>ONE UNIVERSE. ENDLESS POSSIBILITIES.</h2>
+        <p>Every idea opens a new dimension.</p>
+    </section>
+
+    <section class="projects" id="projects">
+        <div class="tag">CHOOSE YOUR DESTINATION</div>
+        <h2>EXPLORE THE DIMENSIONS</h2>
+        <p>Enter a world built with code and imagination.</p>
+
+        <div class="portal-grid">
+
+            <a href="ascii.html" class="portal portal-ascii">
+                <span class="portal-number">DIMENSION 01</span>
+                <span class="portal-symbol">⌘</span>
+                <span class="portal-title">ASCII DIMENSION</span>
+                <span class="portal-description">Where code becomes art.</span>
+                <span class="portal-enter">ENTER PORTAL ↗</span>
+            </a>
+
+            <button class="portal portal-neon" data-project="neon">
+                <span class="portal-number">DIMENSION 02</span>
+                <span class="portal-symbol">◈</span>
+                <span class="portal-title">NEON DIMENSION</span>
+                <span class="portal-description">Enter the holographic world.</span>
+                <span class="portal-enter">ENTER PORTAL ↗</span>
+            </button>
+
+            <button class="portal portal-ai" data-project="ai">
+                <span class="portal-number">DIMENSION 03</span>
+                <span class="portal-symbol">✧</span>
+                <span class="portal-title">AI DIMENSION</span>
+                <span class="portal-description">Intelligence beyond boundaries.</span>
+                <span class="portal-enter">ENTER PORTAL ↗</span>
+            </button>
+
+            <button class="portal portal-dark" data-project="dark">
+                <span class="portal-number">DIMENSION 04</span>
+                <span class="portal-symbol">☠</span>
+                <span class="portal-title">DARK DIMENSION</span>
+                <span class="portal-description">Stories from the unknown.</span>
+                <span class="portal-enter">ENTER PORTAL ↗</span>
+            </button>
+
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="tag">BEYOND THE ORDINARY</div>
+        <h2>THE CREATOR BEHIND THE UNIVERSE</h2>
+        <p>
+            A creative technology space exploring programming,
+            artificial intelligence, digital art and imagination.
+        </p>
+        <div class="creator-name">CREATED BY MARUT</div>
+    </section>
+
+    <footer>
+        <div class="logo">404VERSE<span>.</span></div>
+        <p>NOT FOUND IN THE ORDINARY. BUILT BEYOND IMAGINATION.</p>
+        <p class="copyright">© 2026 404VERSE. ALL RIGHTS RESERVED.</p>
+    </footer>
+</main>
+
+<div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="modal-content">
+        <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+        <div class="tag" id="modalTag">DIMENSION 01</div>
+        <div class="modal-symbol" id="modalSymbol">⌘</div>
+        <h2 id="modalTitle">ASCII DIMENSION</h2>
+        <p id="modalDescription"></p>
+        <div class="modal-tech" id="modalTech"></div>
+        <span class="modal-status">EXPERIMENT / IN DEVELOPMENT</span>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
